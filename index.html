@@ -40,8 +40,34 @@ footer{text-align:center;padding:35px;color:#0f374b}
 <div class="card">
   <h3>R Project: Egg Production Analysis</h3>
   <p>Analyzed 12 observations to investigate how food and water uptake affect egg production using correlation and multiple linear regression in R.</p>
-  <p>Food uptake showed a strong positive correlation with egg production (r = 0.85). Water uptake also had a strong correlation (r = 0.79).</p>
-  <p>The regression model explained 74.4% of the variation in egg production (R² = 0.744). Residual normality was checked using the Shapiro-Wilk test (p = 0.098).</p>
+  <img src="egg_chart.png" style="width:100%; border-radius:10px;">
+  <p><strong>Results:</strong> Food uptake r = 0.85, water uptake r = 0.79. Regression R² = 0.744, explaining 74.4% of variation in egg production. Shapiro-Wilk p = 0.098, residuals approximately normal.</p>
+  <p><strong>My R Code:</strong></p>
+  <pre style="text-align:left; overflow:auto; background:#ffffff; padding:10px; font-size:12px;">
+dataset &lt;- read.csv("eggpattie.csv")
+str(dataset)
+summary(dataset)
+
+# Multiple linear regression
+model &lt;- lm(Egg.production ~ Food_uptake + water_uptake,
+            data = dataset)
+summary(model)
+
+# Correlation
+cor(dataset)
+
+# ANOVA and model selection
+model2 &lt;- aov(Egg.production ~ water_uptake + Food_uptake,
+              data = dataset)
+anova(model)
+AIC(model); BIC(model)
+
+# Residual diagnostics
+shapiro.test(residuals(model))
+plot(dataset$Food_uptake, dataset$Egg.production,
+     col = "blue",
+     xlab = "Food uptake", ylab = "Egg production")
+  </pre>
   <p><strong>Tools:</strong> R, regression, correlation, ANOVA, residual diagnostics</p>
 </div>
 <div class="card"><b>📈 Excel Report</b><p>Weekly shop sales report. Total KES 128,600. Best day: Saturday. Stock & expenses tracked.</p></div>
