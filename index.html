@@ -70,7 +70,24 @@ plot(dataset$Food_uptake, dataset$Egg.production,
   </pre>
   <p><strong>Tools:</strong> R, regression, correlation, ANOVA, residual diagnostics</p>
 </div>
-<div class="card"><b>📈 Excel Report</b><p>Weekly shop sales report. Total KES 128,600. Best day: Saturday. Stock & expenses tracked.</p></div>
+<div class="card">
+  <h3>Excel Project: Diamond Price Analysis</h3>
+  <p>Analyzed 100 diamonds by weight, quality, color and price in Excel. Added price_per_carat and built an Analysis sheet with live formulas.</p>
+  <img src="excel_chart.png" style="width:100%; border-radius:10px;">
+  <p><strong>Results:</strong> Average price 4,534, highest 18,296, lowest 382. Ideal was most common quality (39), then Premium (35). Weight and price correlation = 0.925, so heavier diamonds cost much more. Average price by quality: Fair 3,508, Good 6,500, Very Good 4,130, Premium 5,040, Ideal 3,943.</p>
+  <p><strong>My Excel Formulas:</strong></p>
+  <pre style="text-align:left; white-space:pre-wrap; word-wrap:break-word; background:#ffffff; padding:10px; font-size:12px;">
+price_per_carat: =D2/A2
+Total: =COUNT(lab2_data!D2:D101)
+Average price: =AVERAGE(lab2_data!D2:D101)
+Highest: =MAX(lab2_data!D2:D101)
+Lowest: =MIN(lab2_data!D2:D101)
+Correlation: =CORREL(lab2_data!A2:A101,lab2_data!D2:D101)
+Ideal count: =COUNTIF(lab2_data!B2:B101,"Ideal")
+Avg by quality: =AVERAGEIF(lab2_data!B2:B101,"Ideal",lab2_data!D2:D101)
+  </pre>
+  <p><strong>Tools:</strong> Excel, AVERAGEIF, COUNTIF, CORREL, charts</p>
+</div>
 <div class="card"><b>🎨 Canva & Support</b><p>Business posters and fast, polite WhatsApp replies in English and Kiswahili.</p></div>
 </div></section>
 
