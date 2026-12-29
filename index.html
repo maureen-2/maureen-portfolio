@@ -5,14 +5,19 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Maureen Muthiani | Virtual Assistant & Data</title>
 <style>
-body{font-family:Arial,sans-serif;margin:0;background:#f4f8f9;color:#24333a}
-header{background:#0f374b;color:white;padding:50px 20px;text-align:center}
-header h1{margin:0;font-size:42px}
-header h2{color:#78e1cd;font-weight:normal}
-section{max-width:900px;margin:25px auto;background:white;padding:30px;border-radius:18px}
-h3{color:#0f374b}
-.price{background:#12a08c;color:white;text-align:center;font-size:22px;font-weight:bold}
-a.button{background:#12a08c;color:white;padding:14px 24px;border-radius:30px;text-decoration:none;display:inline-block}
+*{box-sizing:border-box}body{font-family:Arial,sans-serif;margin:0;background:#eef5f6;color:#24333a}
+header{background:linear-gradient(135deg,#0f374b,#12a08c);color:white;padding:70px 20px;text-align:center}
+header h1{margin:0;font-size:48px}header h2{color:#c8fff2;font-weight:normal}
+.button{background:white;color:#0f374b;padding:15px 30px;border-radius:30px;text-decoration:none;font-weight:bold;display:inline-block;margin-top:15px}
+.wrap{max-width:1000px;margin:auto;padding:20px}
+section{background:white;padding:30px;border-radius:20px;margin:25px 0;box-shadow:0 5px 20px rgba(0,0,0,.08)}
+h3{color:#0f374b;font-size:28px;margin-top:0}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px}
+.card{background:#e6f7f3;padding:22px;border-radius:16px}
+.card b{color:#0f374b;font-size:19px}
+.pill{display:inline-block;background:#0f374b;color:white;padding:9px 16px;border-radius:25px;margin:5px;font-size:15px}
+.price{background:#12a08c;color:white;text-align:center;font-size:24px;font-weight:bold}
+footer{text-align:center;padding:35px;color:#0f374b}
 </style>
 </head>
 <body>
@@ -20,41 +25,31 @@ a.button{background:#12a08c;color:white;padding:14px 24px;border-radius:30px;tex
 <h1>Maureen Muthiani</h1>
 <h2>Virtual Assistant | Data & Statistics</h2>
 <p>Nairobi, Kenya • English & Kiswahili • Available Daily</p>
-<a class="button" href="https://wa.me/254742506403">WhatsApp Me</a>
+<a class="button" href="https://wa.me/254742506403">💬 WhatsApp Me</a>
 </header>
+<div class="wrap">
+<section><h3>About Me</h3>
+<p>I help businesses and students save time with organized virtual support, accurate data work, and clear statistical analysis. Fast replies, accurate work, and your information stays private.</p></section>
 
-<section>
-<h3>About Me</h3>
-<p>I help businesses and students save time with organized virtual support, accurate data work, and clear statistical analysis.</p>
+<section><h3>My Skills</h3>
+<span class="pill">R Programming</span><span class="pill">Statistics</span><span class="pill">Excel</span><span class="pill">Google Sheets</span><span class="pill">Data Analysis</span><span class="pill">Canva</span><span class="pill">WhatsApp Support</span><span class="pill">Email Support</span>
 </section>
 
-<section>
-<h3>Services</h3>
-<ul>
-<li>WhatsApp & Email customer support</li>
-<li>Data entry, Excel & Google Sheets</li>
-<li>Statistical analysis & R Programming</li>
-<li>Charts, graphs & reports</li>
-<li>Canva posters & social media posts</li>
-<li>Online research</li>
-</ul>
-</section>
+<section><h3>Example Work</h3>
+<div class="grid">
+<div class="card"><b>📊 Statistics & R</b><p>Analyzed 120 students. Mean 68, Kiswahili best (75), Maths lowest (64). Charts + recommendations in R.</p></div>
+<div class="card"><b>📈 Excel Report</b><p>Weekly shop sales report. Total KES 128,600. Best day: Saturday. Stock & expenses tracked.</p></div>
+<div class="card"><b>🎨 Canva & Support</b><p>Business posters and fast, polite WhatsApp replies in English and Kiswahili.</p></div>
+</div></section>
 
-<section>
-<h3>Example Work</h3>
-<p><b>Statistics & R:</b> Analyzed scores for 120 students. Mean 68, Kiswahili best, Maths lowest. Made charts and recommendations in R.</p>
-<p><b>Excel:</b> Weekly sales report for a shop. Total KES 128,600, best day Saturday.</p>
-<p><b>Canva & Support:</b> Business posters and fast, polite WhatsApp replies in English and Kiswahili.</p>
-</section>
+<section class="price">KES 1,000/day • KES 5,000/week • KES 20,000/month</section>
 
-<section class="price">
-KES 1,000/day • KES 5,000/week • KES 20,000/month
+<section><h3>Contact Me</h3>
+<p>📱 WhatsApp: 0742 506 403</p>
+<p>✉️ Email: maureenmuthiani43@gmail.com</p>
+<a class="button" style="background:#12a08c;color:white" href="https://wa.me/254742506403">Start Working With Me</a>
 </section>
-
-<section>
-<h3>Contact</h3>
-<p>WhatsApp: 0742 506 403</p>
-<p>Email: maureenmuthiani43@gmail.com</p>
-</section>
+</div>
+<footer>© Maureen Muthiani - Nairobi, Kenya</footer>
 </body>
 </html>
